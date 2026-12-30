@@ -1,0 +1,11 @@
+{
+  "name": "@jobsynch/bbtest-6e8d1c",
+  "version": "1.0.0",
+  "description": "bbtest npm publish probe package (GitHub Packages access-control setup)",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JobSynch/bbtest-6e8d1c.git"
+  },
+  "license": "MIT"
+}
